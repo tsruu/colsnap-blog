@@ -3,9 +3,9 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ColSNAP: one encoding, four index sizes</title>
+    <title>ColSNAP: one encoding, multiple index sizes</title>
     <meta name="description" content="ColSNAP pools a multi-vector retriever's 32×32 patch grid into nested levels of 1,024, 128, 16 and 1 vectors and trains them together, so the index size is chosen at indexing time. AAAI 2027.">
-    <meta property="og:title" content="ColSNAP: one encoding, four index sizes">
+    <meta property="og:title" content="ColSNAP: one encoding, multiple index sizes">
     <meta property="og:description" content="Spatial Matryoshka training for multi-granularity visual document retrieval. AAAI 2027.">
     <meta property="og:type" content="article">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -49,8 +49,8 @@
       <section class="hero" aria-label="Introduction">
         <p class="hero__kicker">AAAI 2027 &middot; Main Technical Track</p>
         <h1 class="hero__title">ColSNAP</h1>
-        <p class="hero__dek">One encoding, four index sizes.</p>
-        <p class="hero__lead">Multi-vector retrievers are the leading approach to searching visual documents, and the most expensive to store: <b>about a thousand vectors per page</b>. Most ways of shrinking that index make you pick one size before you train. ColSNAP lets you <span class="u-b">pick afterwards</span>: <span class="u-h">one model, one encoding pass, four index sizes</span>.</p>
+        <p class="hero__dek">One encoding, multiple index sizes.</p>
+        <p class="hero__lead">Multi-vector retrievers are the leading approach to searching visual documents, and the most expensive to store: <b>about a thousand vectors per page</b>. Most ways of shrinking that index make you pick one size before you train. ColSNAP lets you <span class="u-b">pick afterwards</span>: <span class="u-h">one model, one encoding pass, multiple index sizes</span>.</p>
         <div class="badges" aria-label="Resources">
           <a class="badge badge--arxiv" href="https://arxiv.org/abs/2608.29951" target="_blank" rel="noopener"><span class="badge__l">arXiv</span><span class="badge__r">2608.29951</span></a>
           <a class="badge badge--pdf" href="https://arxiv.org/pdf/2608.29951" target="_blank" rel="noopener"><span class="badge__l">Paper</span><span class="badge__r">PDF</span></a>
