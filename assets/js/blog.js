@@ -643,28 +643,7 @@
     mark();
   }
 
-  /* ------------------------------------------------------------------ */
-  /* Blocks fade up as they scroll into view                             */
-  /* ------------------------------------------------------------------ */
-  function reveal() {
-    if (!('IntersectionObserver' in window) || reduceMotion.matches) return;
-    const els = document.querySelectorAll(
-      '.tldr, .specs-label, .specs > .spec, section h2, section h3, section > p, section > figure, section > .note, ' +
-      '.terms > .term, section > .eq, section > ul > li, section > .bib');
-    const io = new IntersectionObserver(entries => entries.forEach(e => {
-      if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
-    }), { rootMargin: '0px 0px -8% 0px', threshold: .08 });
-    els.forEach(el => {
-      // Items in a row (stat tiles, loss cards) arrive one after another.
-      const sib = el.parentElement.matches('.specs, .terms') ? [...el.parentElement.children].indexOf(el) : 0;
-      if (sib) el.style.transitionDelay = `${sib * 90}ms`;
-      el.classList.add('reveal');
-      io.observe(el);
-    });
-  }
-
   toc();
-  reveal();
   zoomable(document.querySelector('.fig-pipeline'));
   pyramid(document.getElementById('pyramid'));
   tradeoff(document.getElementById('tradeoff'));

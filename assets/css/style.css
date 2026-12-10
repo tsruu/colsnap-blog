@@ -287,9 +287,6 @@ footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--rule);
 html { scroll-behavior: smooth; }
 section[id] { scroll-margin-top: 64px; }
 
-/* Scroll-in reveal (added by script, so content shows without it) */
-.reveal { opacity: 0; transform: translateY(14px); transition: opacity .6s ease, transform .6s ease; }
-.reveal.is-in { opacity: 1; transform: none; }
 
 @media (max-width: 820px) {
   .charts2 { grid-template-columns: 1fr; }
@@ -306,7 +303,6 @@ section[id] { scroll-margin-top: 64px; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .reveal { opacity: 1; transform: none; transition: none; }
   a, body, .meter > span, .bars .track span, .tip { transition: none; }
 }
 
